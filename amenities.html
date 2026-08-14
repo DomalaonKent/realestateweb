@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amenities | Skyline Residences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="unit-details.css">
+<link rel="stylesheet" href="amenities.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+        <path d="M4 30V10L10 6V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <path d="M10 30V4L18 1V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <path d="M18 30V8L24 5V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <path d="M24 30V12L30 9V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <line x1="2" y1="30" x2="32" y2="30" stroke="#e0ab3f" stroke-width="1.6"/>
+      </svg>
+      <span class="logo-text">
+        <span class="name">SKYLINE</span><br>
+        <span class="sub">Residences</span><br>
+        <span class="tag">Elevate Your Everyday</span>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="amenities.html" class="active">Amenities</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+        <li><a href="index.html#location">Location</a></li>
+        <li><a href="index.html#blog">Blog</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="index.html#contact" class="btn btn-gold" style="display:none" id="desktopInquireBtn">Inquire Now</a>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div id="mobileMenu" style="display:none;background:var(--navy-2);padding:10px 24px 20px;">
+  <ul style="display:flex;flex-direction:column;gap:14px;">
+    <li><a href="index.html" style="color:#fff;">Home</a></li>
+    <li><a href="about.html" style="color:#fff;">About Us</a></li>
+    <li><a href="properties.html" style="color:#fff;">Properties</a></li>
+    <li><a href="amenities.html" style="color:#e0ab3f;">Amenities</a></li>
+    <li><a href="index.html#location" style="color:#fff;">Location</a></li>
+    <li><a href="index.html#contact" style="color:#fff;">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= AMENITIES HERO ================= -->
+<section class="amen-hero">
+  <div class="container amen-hero-content">
+    <div class="eyebrow">Amenities</div>
+    <h1>Elevated Living, Everyday Conveniences.</h1>
+    <p>At Skyline Residences, every detail is designed to enrich your lifestyle. Enjoy a wide range of world-class amenities that bring comfort, relaxation, and convenience right at your doorstep.</p>
+  </div>
+</section>
+
+<!-- ================= TOP AMENITIES GRID ================= -->
+<section class="top-amenities">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow" style="justify-content:center;">Top Amenities</div>
+      <h2>Everything You Need, All in One Place</h2>
+      <p>Thoughtfully curated amenities that support your active lifestyle, relaxation, and productivity.</p>
+    </div>
+
+    <div class="amen-grid" id="topAmenGrid"></div>
+  </div>
+</section>
+
+<!-- ================= MORE AMENITIES ================= -->
+<section class="more-amenities">
+  <div class="container more-amen-grid">
+    <div class="more-amen-media">
+      <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1000&auto=format&fit=crop" alt="Skyline Residences building at night">
+    </div>
+    <div>
+      <div class="more-amen-head">
+        <div class="eyebrow">More Amenities</div>
+        <h2>Designed for Comfort, Built for You</h2>
+        <p>Discover more features that make everyday living effortless and enjoyable.</p>
+      </div>
+      <div class="more-amen-list" id="moreAmenList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AMENITIES CTA BANNER ================= -->
+<section class="amen-cta">
+  <div class="container amen-cta-flex">
+    <div class="amen-cta-left">
+      <div class="diamond">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l3 3-3 3-3-3z"/><path d="M12 15l3 3-3 3-3-3z"/><path d="M3 12l3-3 3 3-3 3z"/><path d="M15 12l3-3 3 3-3 3z"/></svg>
+      </div>
+      <div>
+        <h3>Live Better Every Day</h3>
+        <p>Experience the perfect blend of luxury, comfort, and convenience.</p>
+      </div>
+    </div>
+    <div class="amen-cta-mid">
+      <strong>Want to learn more about our amenities?</strong>
+      Schedule a visit and see what makes Skyline Residences the perfect place to call home.
+    </div>
+    <a href="properties.html" class="btn btn-gold">Schedule a Tour &rarr;</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer style="margin-top:0;">
+  <div class="container footer-grid-alt">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <svg width="30" height="30" viewBox="0 0 34 34" fill="none">
+          <path d="M4 30V10L10 6V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <path d="M10 30V4L18 1V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <path d="M18 30V8L24 5V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <path d="M24 30V12L30 9V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <line x1="2" y1="30" x2="32" y2="30" stroke="#e0ab3f" stroke-width="1.6"/>
+        </svg>
+        <span class="logo-text">
+          <span class="name">SKYLINE</span><br>
+          <span class="sub">Residences</span><br>
+          <span class="tag">Elevate Your Everyday</span>
+        </span>
+      </a>
+      <p>Building communities. Inspiring lifestyles. Creating better tomorrows.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="Youtube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l6 3-6 3V9z" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2h3a5 5 0 0 0 5 5v3a8 8 0 0 1-5-1.7V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.2a3 3 0 1 0 2 2.8V2z"/></svg></a>
+      </div>
+    </div>
+
+    <div>
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="index.html#location">Location</a></li>
+        <li><a href="index.html#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Properties</h5>
+      <ul>
+        <li><a href="unit-details.html?unit=studio">Studio Unit</a></li>
+        <li><a href="unit-details.html?unit=one-bedroom">1 Bedroom Unit</a></li>
+        <li><a href="unit-details.html?unit=two-bedroom">2 Bedroom Unit</a></li>
+        <li><a href="unit-details.html?unit=three-bedroom">3 Bedroom Unit</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Help & Support</h5>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Site Map</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Contact Us</h5>
+      <ul class="contact-list">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 123 Skyline Drive, Metro City, Philippines 1234</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.5 2.9.6a2 2 0 0 1 1.8 2.1z"/></svg> +63 912 345 6789</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg> info@skylineresidences.ph</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Mon - Sun | 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+
+    <div class="newsletter">
+      <h5>Newsletter</h5>
+      <p>Subscribe to get updates on our latest projects and exclusive offers!</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">&rarr;</button>
+      </form>
+    </div>
+  </div>
+
+  <p class="copyright">&copy; 2026 Skyline Residences. All Rights Reserved.</p>
+</footer>
+
+<!-- ================= AMENITY DETAILS MODAL ================= -->
+<div class="modal-overlay" id="amenModalOverlay">
+  <div class="amen-modal-card" id="amenModalCard">
+    <div class="amen-modal-media">
+      <img id="amenModalImg" src="" alt="">
+      <button type="button" class="modal-close" id="amenModalClose" aria-label="Close">&times;</button>
+      <div class="amen-modal-icon" id="amenModalIcon"></div>
+    </div>
+    <div class="amen-modal-body">
+      <h3 id="amenModalTitle">Amenity</h3>
+      <div class="amen-modal-hours">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <span id="amenModalHours">Hours</span>
+      </div>
+      <p class="desc" id="amenModalDesc">Description</p>
+      <h5>Highlights</h5>
+      <ul class="amen-modal-highlights" id="amenModalHighlights"></ul>
+      <a href="index.html#contact" class="btn btn-gold">Ask About This Amenity</a>
+    </div>
+  </div>
+</div>
+
+<script src="amenities-data.js"></script>
+<script src="amenities.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

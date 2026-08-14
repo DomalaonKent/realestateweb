@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Properties | Skyline Residences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="properties.css">
+<link rel="stylesheet" href="unit-details.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+        <path d="M4 30V10L10 6V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <path d="M10 30V4L18 1V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <path d="M18 30V8L24 5V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <path d="M24 30V12L30 9V30" stroke="#e0ab3f" stroke-width="1.6"/>
+        <line x1="2" y1="30" x2="32" y2="30" stroke="#e0ab3f" stroke-width="1.6"/>
+      </svg>
+      <span class="logo-text">
+        <span class="name">SKYLINE</span><br>
+        <span class="sub">Residences</span><br>
+        <span class="tag">Elevate Your Everyday</span>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="properties.html" class="active">Properties</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+        <li><a href="index.html#location">Location</a></li>
+        <li><a href="index.html#blog">Blog</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="index.html#contact" class="btn btn-gold" style="display:none" id="desktopInquireBtn">Inquire Now</a>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div id="mobileMenu" style="display:none;background:var(--navy-2);padding:10px 24px 20px;">
+  <ul style="display:flex;flex-direction:column;gap:14px;">
+    <li><a href="index.html" style="color:#fff;">Home</a></li>
+    <li><a href="about.html" style="color:#fff;">About Us</a></li>
+    <li><a href="properties.html" style="color:#e0ab3f;">Properties</a></li>
+    <li><a href="amenities.html" style="color:#fff;">Amenities</a></li>
+    <li><a href="index.html#location" style="color:#fff;">Location</a></li>
+    <li><a href="index.html#contact" style="color:#fff;">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ================= PROPERTIES HERO ================= -->
+<section class="prop-hero">
+  <div class="container prop-hero-grid">
+    <div class="prop-hero-content">
+      <div class="eyebrow">Properties</div>
+      <h1>Find the Perfect Condo<span class="gold-line" style="display:block;">That Fits Your Lifestyle.</span></h1>
+      <p>Explore our wide selection of quality condominiums in prime locations. Designed for comfort, built for the future.</p>
+    </div>
+    <div class="prop-hero-media">
+      <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1200&auto=format&fit=crop" alt="Skyline Residences building and pool at dusk">
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <!-- ================= BREADCRUMB ================= -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a><span class="sep">&rsaquo;</span><span class="current">Properties</span>
+  </div>
+
+  <!-- ================= FILTER BAR ================= -->
+  <div class="filter-bar">
+    <div class="filter-label">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
+      Filters
+    </div>
+    <div class="filter-select">
+      <select id="filterType">
+        <option>All Types</option>
+        <option>Studio</option>
+        <option>1 Bedroom</option>
+        <option>2 Bedroom</option>
+        <option>3 Bedroom</option>
+      </select>
+    </div>
+    <div class="filter-select">
+      <select id="filterLocation">
+        <option>All Locations</option>
+        <option>Tower A</option>
+        <option>Tower B</option>
+        <option>Tower C</option>
+      </select>
+    </div>
+    <div class="filter-select">
+      <select id="filterPrice">
+        <option>Any Price</option>
+        <option>Under ₱2,000,000</option>
+        <option>₱2,000,000 - ₱5,000,000</option>
+        <option>Above ₱5,000,000</option>
+      </select>
+    </div>
+    <div class="filter-select">
+      <select id="filterBedrooms">
+        <option>Any</option>
+        <option>Studio</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+    </div>
+    <div class="filter-select">
+      <select id="filterBathrooms">
+        <option>Any</option>
+        <option>1</option>
+        <option>2</option>
+      </select>
+    </div>
+    <button class="filter-apply" type="button">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      Apply Filters
+    </button>
+  </div>
+
+  <!-- ================= RESULTS BAR ================= -->
+  <div class="results-bar">
+    <span id="resultsCount">Showing 1&ndash;4 of 4 properties</span>
+    <div class="sort-select">
+      <select id="sortBy">
+        <option>Sort by: Newest First</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Size: Largest First</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- ================= PROPERTY LIST (rendered by properties.js) ================= -->
+  <div class="property-list" id="propertyList"></div>
+
+  <!-- ================= PAGINATION ================= -->
+  <div class="pagination">
+    <button aria-label="Previous page">&laquo;</button>
+    <a href="#" class="active">1</a>
+    <button aria-label="Next page">&raquo;</button>
+  </div>
+</div>
+
+<!-- ================= PROPERTIES CTA ================= -->
+<section class="prop-cta">
+  <div class="container prop-cta-inner">
+    <div class="prop-cta-left">
+      <div class="icon-box">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+      </div>
+      <div>
+        <h3>Can't find what you're looking for?</h3>
+        <p>Let us help you find the perfect condo that matches your needs.</p>
+      </div>
+    </div>
+    <a href="index.html#contact" class="btn btn-gold">Contact Our Specialist &rarr;</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer style="margin-top:0;">
+  <div class="container footer-grid-alt">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <svg width="30" height="30" viewBox="0 0 34 34" fill="none">
+          <path d="M4 30V10L10 6V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <path d="M10 30V4L18 1V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <path d="M18 30V8L24 5V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <path d="M24 30V12L30 9V30" stroke="#e0ab3f" stroke-width="1.6"/>
+          <line x1="2" y1="30" x2="32" y2="30" stroke="#e0ab3f" stroke-width="1.6"/>
+        </svg>
+        <span class="logo-text">
+          <span class="name">SKYLINE</span><br>
+          <span class="sub">Residences</span><br>
+          <span class="tag">Elevate Your Everyday</span>
+        </span>
+      </a>
+      <p>Building communities. Inspiring lifestyles. Creating better tomorrows.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="Youtube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l6 3-6 3V9z" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2h3a5 5 0 0 0 5 5v3a8 8 0 0 1-5-1.7V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.2a3 3 0 1 0 2 2.8V2z"/></svg></a>
+      </div>
+    </div>
+
+    <div>
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="index.html#location">Location</a></li>
+        <li><a href="index.html#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Properties</h5>
+      <ul>
+        <li><a href="unit-details.html?unit=studio">Studio Unit</a></li>
+        <li><a href="unit-details.html?unit=one-bedroom">1 Bedroom Unit</a></li>
+        <li><a href="unit-details.html?unit=two-bedroom">2 Bedroom Unit</a></li>
+        <li><a href="unit-details.html?unit=three-bedroom">3 Bedroom Unit</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Help & Support</h5>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Site Map</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5>Contact Us</h5>
+      <ul class="contact-list">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 123 Skyline Drive, Metro City, Philippines 1234</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .6 2.9a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.5 2.9.6a2 2 0 0 1 1.8 2.1z"/></svg> +63 912 345 6789</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg> info@skylineresidences.ph</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Mon - Sun | 9:00 AM - 6:00 PM</li>
+      </ul>
+    </div>
+
+    <div class="newsletter">
+      <h5>Newsletter</h5>
+      <p>Subscribe to get updates on our latest projects and exclusive offers!</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">&rarr;</button>
+      </form>
+    </div>
+  </div>
+
+  <p class="copyright">&copy; 2026 Skyline Residences. All Rights Reserved.</p>
+</footer>
+
+<!-- ================= INQUIRE MODAL ================= -->
+<div class="modal-overlay" id="inquireModalOverlay">
+  <div class="modal-inquire" id="inquireModalCard">
+    <div class="modal-inquire-header">
+      <h3>Inquire About This Property</h3>
+      <button type="button" class="modal-close" id="inquireModalClose" aria-label="Close">&times;</button>
+    </div>
+
+    <div class="modal-inquire-body">
+      <div class="modal-unit-preview">
+        <div class="modal-unit-thumb"><img id="inqUnitImg" src="" alt=""></div>
+        <div class="modal-unit-info">
+          <h4 id="inqUnitTitle">Unit</h4>
+          <div class="modal-unit-loc">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span id="inqUnitLoc"></span>
+          </div>
+          <div class="modal-unit-specs" id="inqUnitSpecs"></div>
+          <div class="modal-unit-price-label">Price starts at</div>
+          <div class="modal-unit-price" id="inqUnitPrice"></div>
+        </div>
+      </div>
+
+      <form id="inquireForm2">
+        <div class="modal-section-title">Your Information</div>
+
+        <div class="modal-grid-2">
+          <div class="field">
+            <label>Full Name <span class="req">*</span></label>
+            <input type="text" placeholder="Enter your full name" required>
+          </div>
+          <div class="field">
+            <label>Email Address <span class="req">*</span></label>
+            <input type="email" placeholder="Enter your email address" required>
+          </div>
+        </div>
+        <div class="modal-grid-2">
+          <div class="field">
+            <label>Phone Number <span class="req">*</span></label>
+            <input type="tel" placeholder="09XXXXXXXXX" required>
+          </div>
+          <div class="field">
+            <label>Preferred Contact Method</label>
+            <select>
+              <option value="" selected disabled>Select an option</option>
+              <option>Phone Call</option>
+              <option>Email</option>
+              <option>SMS / Text</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="modal-section-title">Inquiry Details</div>
+        <div class="field">
+          <label>Message <span class="req">*</span></label>
+          <textarea id="inqMessage" required></textarea>
+        </div>
+        <div class="field">
+          <label>Preferred Schedule for Viewing <span class="optional">(Optional)</span></label>
+          <div class="modal-grid-2">
+            <input type="date">
+            <input type="time">
+          </div>
+        </div>
+
+        <label class="modal-checkbox">
+          <input type="checkbox" required>
+          <span>I agree to the <a href="#">Privacy Policy</a> and <a href="#">Terms &amp; Conditions</a>.</span>
+        </label>
+
+        <div class="modal-btn-row">
+          <button type="button" class="btn btn-outline" id="inquireCancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-gold">Submit Inquiry</button>
+        </div>
+        <p class="form-msg" id="inquireFormMsg2">Thank you! We'll get back to you shortly.</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="units-data.js"></script>
+<script src="properties.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
